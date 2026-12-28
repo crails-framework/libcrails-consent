@@ -1,0 +1,38 @@
+intf_libs = # Interface dependencies.
+impl_libs = # Implementation dependencies.
+import intf_libs += libcrails%lib{crails}
+import intf_libs += libcrails-semantics%lib{crails-semantics}
+import intf_libs += libcrails-design-patterns%lib{crails-design-patterns}
+import intf_libs += libcrails-router%lib{crails-router}
+import intf_libs += libcrails-i18n%lib{crails-i18n}
+import intf_libs += libcrails-controllers%lib{crails-controllers}
+import intf_libs += libcrails-action%lib{crails-action}
+
+lib{crails-consent}: {hxx ixx txx cxx}{**} $impl_libs $intf_libs
+
+hxx{export}@./: cxx.importable = false
+
+cxx.poptions =+  "-I$out_root" "-I$src_root"
+
+{hbmia obja}{*}: cxx.poptions += -DLIBCRAILS_CONSENT_STATIC_BUILD
+{hbmis objs}{*}: cxx.poptions += -DLIBCRAILS_CONSENT_SHARED_BUILD
+
+lib{crails-consent}:
+{
+  cxx.export.poptions = "-I$out_root/libcrails-consent/" "-I$src_root/libcrails-consent/"
+  cxx.export.libs = $intf_libs
+}
+
+liba{crails-consent}: cxx.export.poptions += -DLIBCRAILS_CONSENT_STATIC
+libs{crails-consent}: cxx.export.poptions += -DLIBCRAILS_CONSENT_SHARED
+
+if $version.pre_release
+  lib{crails-consent}: bin.lib.version = "-$version.project_id"
+else
+  lib{crails-consent}: bin.lib.version = "-$version.major.$version.minor"
+
+{hxx ixx txx}{*}:
+{
+  install         = include/
+  install.subdirs = true
+}

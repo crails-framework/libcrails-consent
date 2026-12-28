@@ -1,0 +1,11 @@
+: 1
+name: libcrails-consent
+version: 2.0.0
+summary: cookie and tracker consent management for the crails framework
+license: BSD-3-Clause
+description-file: README.md
+url: https://github.com/crails-framework/libcrails-consent.git
+email: michael@unetresgrossebite.com
+depends: * build2 >= 0.15.0
+depends: * bpkg >= 0.15.0
+depends: { libcrails libcrails-semantics libcrails-design-patterns libcrails-i18n libcrails-router libcrails-controllers libcrails-action } ^2.0.0
