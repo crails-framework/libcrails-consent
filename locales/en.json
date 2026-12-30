@@ -1,0 +1,34 @@
+{
+  "consent": {
+    "title": "Cookies",
+    "introduction": "We would like your permission to use optional trackers.",
+    "accept_all": "Accept all",
+    "reject_all": "Reject all",
+    "customize": "Choose",
+    "save": "Save my choice",
+    "details": "Details",
+    "provider": "Provider",
+    "purpose": "Purpose",
+    "duration": "Duration",
+    "categories": {
+      "necessary": {
+        "title": "Necessary",
+        "description": "Required for the site to work."
+      }
+    },
+    "trackers": {
+      "session": {
+        "name": "Session",
+        "provider": "This site",
+        "purpose": "Keeps you signed in and protects forms",
+        "duration": "Until the browser closes"
+      },
+      "consent": {
+        "name": "Consent choice",
+        "provider": "This site",
+        "purpose": "Remembers your cookie choice",
+        "duration": "6 months"
+      }
+    }
+  }
+}

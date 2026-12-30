@@ -1,0 +1,34 @@
+{
+  "consent": {
+    "title": "Cookies",
+    "introduction": "Queremos usar rastreadores opcionales, con su permiso.",
+    "accept_all": "Aceptar todo",
+    "reject_all": "Rechazar todo",
+    "customize": "Elegir",
+    "save": "Guardar mi elección",
+    "details": "Más información",
+    "provider": "Proveedor",
+    "purpose": "Finalidad",
+    "duration": "Duración",
+    "categories": {
+      "necessary": {
+        "title": "Necesarias",
+        "description": "Imprescindibles para el funcionamiento del sitio."
+      }
+    },
+    "trackers": {
+      "session": {
+        "name": "Sesión",
+        "provider": "Este sitio",
+        "purpose": "Mantiene la sesión y protege los formularios",
+        "duration": "Hasta cerrar el navegador"
+      },
+      "consent": {
+        "name": "Elección sobre cookies",
+        "provider": "Este sitio",
+        "purpose": "Recuerda su elección sobre cookies",
+        "duration": "6 meses"
+      }
+    }
+  }
+}

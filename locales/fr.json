@@ -1,0 +1,34 @@
+{
+  "consent": {
+    "title": "Cookies",
+    "introduction": "Nous souhaitons utiliser des traceurs facultatifs, avec votre accord.",
+    "accept_all": "Tout accepter",
+    "reject_all": "Tout refuser",
+    "customize": "Choisir",
+    "save": "Enregistrer mon choix",
+    "details": "En savoir plus",
+    "provider": "Fournisseur",
+    "purpose": "Finalité",
+    "duration": "Durée",
+    "categories": {
+      "necessary": {
+        "title": "Nécessaires",
+        "description": "Indispensables au fonctionnement du site."
+      }
+    },
+    "trackers": {
+      "session": {
+        "name": "Session",
+        "provider": "Ce site",
+        "purpose": "Maintient la connexion et protège les formulaires",
+        "duration": "Jusqu’à la fermeture du navigateur"
+      },
+      "consent": {
+        "name": "Choix sur les cookies",
+        "provider": "Ce site",
+        "purpose": "Mémorise votre choix sur les cookies",
+        "duration": "6 mois"
+      }
+    }
+  }
+}
